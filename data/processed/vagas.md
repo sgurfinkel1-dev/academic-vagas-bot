@@ -1,10 +1,11 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2176)
+## Públicas federais (2177)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Docente (outros) — Universidade de São Paulo — Instituto de Física de São Carlos | Universidade de São Paulo — Instituto de Física de São Carlos |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-ifsc-38-2026-de-28-de-outubro-de-2026-20261029134224262244180) |
 | Professor Assistente | UFMG |  |  | sem prazo identificado | [link](https://www.ufmg.br/concursos/Concursos/Professor-Assistente/index.html) |
 | Professor Substituto/Visitante | UFMG |  |  | sem prazo identificado | [link](https://www.ufmg.br/concursos/Concursos/Professor-Substituto-Visitante/index.html) |
 | Professor Temporário | UFMG |  |  | sem prazo identificado | [link](https://www.ufmg.br/concursos/Concursos/Professor-Temporario/index.html) |
@@ -2182,10 +2183,28 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (1903)
+## Públicas estaduais (1921)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto em arquitetura/urbanismo — Universidade de São Paulo — Inst | Universidade de São Paulo — Instituto de Arquitetura e Urbanismo | arquitetura/urbanismo |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/retificacao-n-01-do-edital-dvacad-iau-n-04-2026-20261029134223362247306) |
+| Professor efetivo (concurso público) em engenharia — Universidade Estadual Pauli | Universidade Estadual Paulista — Faculdade de Engenharia | engenharia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-324-202610291344410162244224) |
+| Bolsa — Universidade de São Paulo — Museu de Arte Contemporânea (EDITAL CPG PGEH | Universidade de São Paulo — Museu de Arte Contemporânea |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-cpg-pgeha-n-04-de-29-de-outubro-de-2026-20261029134211262245898) |
+| ANULAÇÃO - CONCURSO | Universidade de São Paulo — Escola de Artes, Ciências e Humanidades |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/anulacao-concurso-202610291342211392246875) |
+| ADIAMENTO - CONCURSO | Universidade de São Paulo — Escola de Artes, Ciências e Humanidades |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/adiamento-concurso-202610291342211062246034) |
+| COMUNICADO - CONCURSO | Universidade de São Paulo — Escola de Artes, Ciências e Humanidades | sociologia/antropologia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-202610291342211662246039) |
+| Docente (outros) — Universidade Estadual Paulista — Faculdade de Ciências, Tecno | Universidade Estadual Paulista — Faculdade de Ciências, Tecnologia e Educação |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-de-abertura-de-concurso-para-livre-docencia-n-31-2026-de-29-de-outubro-de-2026-202610291344425162247518) |
+| CONCURSO Nº 08.01, DE 29 DE OUTUBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-29-de-outubro-de-2026-202610291314172742247525) |
+| Professor efetivo (concurso público) — Universidade Estadual Paulista — Campus d | Universidade Estadual Paulista — Campus de Ilha Solteira |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-13-2026-dta-20261029134441162248166) |
+| COMUNICADO - CONCURSO | Universidade Estadual Paulista — Faculdade de Engenharia | engenharia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-2026102913444521662244898) |
+| Docente (outros) — Universidade de São Paulo — Instituto de Geociências (EDITAL  | Universidade de São Paulo — Instituto de Geociências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-igc-usp-atac-n-23-2026-de-29-de-outubro-de-2026-20261029134224362244600) |
+| Docente (outros) — Universidade de São Paulo — Faculdade de Educação (EDITAL CCP | Universidade de São Paulo — Faculdade de Educação |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-ccp-22-2026-20261029134221962247554) |
+| Professor efetivo (concurso público) — Universidade Estadual de Campinas — Secre | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-04-p-14318-2026-de-6-de-novembro-de-2026-20261106134322762262417) |
+| Docente (outros) em biologia — Universidade Estadual Paulista — Instituto de Bio | Universidade Estadual Paulista — Instituto de Biociências | biologia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-33-2026-de-9-de-novembro-de-2026-202611111344414162273777) |
+| COMUNICADO - CONCURSO Nº 23/2026/CENA/DVACAD, DE 11 DE NOVEMBRO DE 2026 | Universidade de São Paulo — Centro de Energia Nuclear na Agricultura |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-n-23-2026-cena-dvacad-de-11-de-novembro-de-2026-2026111113421151662274894) |
+| COMUNICADO - CONCURSO, DE 10 DE NOVEMBRO DE 2026 | Universidade de São Paulo — Instituto de Psicologia | letras/linguística |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-de-10-de-novembro-de-2026-2026111313422471662280007) |
+| COMUNICADO - CONCURSO Nº IP/ATAC 38 | Universidade de São Paulo — Instituto de Psicologia | psicologia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-n-ip-atac-38-2026111313422471662279979) |
+| Professor efetivo (concurso público) em sociologia/antropologia — Universidade E | Universidade Estadual de Campinas — Secretaria Geral | sociologia/antropologia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-09-p-14801-2024-de-13-de-novembro-de-2026-20261113134322762280203) |
 | Professor efetivo (concurso público) — Universidade Estadual Paulista — Faculdad | Universidade Estadual Paulista — Faculdade de Arquitetura, Artes, Comunicação e Design |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-248-de-28-de-outubro-de-2026-revogacao-de-concurso-20261028134445162240180) |
 | ABERTURA - Edital DVACAD/IAU - nº 04/2026 - Processo Seletivo para Professor Tem | Universidade de São Paulo — Instituto de Arquitetura e Urbanismo | arquitetura/urbanismo |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-edital-dvacad-iau-n-04-2026-processo-seletivo-para-professor-temporario-area-arquitetura-urbanismo-e-tecnologia-2026102813422333672242235) |
 | Docente (outros) — Universidade de São Paulo — Faculdade de Medicina (EDITAL DVA | Universidade de São Paulo — Faculdade de Medicina |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-fm-222-2026-2026102813422222442242316) |
@@ -4125,10 +4144,14 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (581)
+## Institutos públicos (585)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| CONCURSO Nº 13.01, DE 29 DE OUTUBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-29-de-outubro-de-2026-202610291314172742246726) |
+| Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-1501-de-29-de-outubro-de-2026-2026102913141762247472) |
+| CONCURSO Nº 03.01, DE 5 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza | administração |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0301-de-5-de-novembro-de-2026-202611051314172742260241) |
+| CONCURSO Nº 08.01, DE 12 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-12-de-novembro-de-2026-202611121314172742279075) |
 | CONCURSO Nº 13.01, DE 28 DE OUTUBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-28-de-outubro-de-2026-202610281314172742242231) |
 | Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0101-de-28-de-outubro-de-2026-2026102813141762241176) |
 | CONCURSO Nº 09.01, DE 28 DE OUTUBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-28-de-outubro-de-2026-202610281314172742242160) |
