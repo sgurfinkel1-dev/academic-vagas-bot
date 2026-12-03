@@ -1,10 +1,26 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2386)
+## Públicas federais (2402)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Secretaria de Gestão de Pessoas (EDITAL Nº 853) | Secretaria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=43) |
+| Professor substituto — Instituto Federal de Educação, Ciência e Tecnologia de Mi | Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=76) |
+| Professor substituto — Seção de Gestão  de Pessoas (Edital Nº 82) | Seção de Gestão  de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=79) |
+| Professor substituto — Universidade Federal Fluminense (EDITAL Nº 149/2026) | Universidade Federal Fluminense |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=93) |
+| Professor substituto — Reitoria (EDITAL Nº 14) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=49) |
+| Edital_IFG_Docente_002_2026_Vers | Instituto Federal de Educação, Ciência e Tecnologia de Goiás |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=54) |
+| Professor substituto — Campus Salinas (EDITAL Nº 254) | Campus Salinas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77) |
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (RETIFI | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=99) |
+| EDITAIS DE 02 DE DEZEMBRO DE 2026 | Reitoria | matemática |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=92) |
+| Professor substituto em farmácia — Pró-Reitoria de Recursos Humanos (EDITAL nº 2 | Pró-Reitoria de Recursos Humanos | farmácia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96) |
+| Professor substituto — Secretaria de Órgãos Colegiados (EDITAL Nº 71/2026) | Secretaria de Órgãos Colegiados |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=123) |
+| Professor substituto — Reitoria (EDITAL Nº 164/2026) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=78) |
+| Professor substituto — Campus Imperatriz (EDITAL Nº 509) | Campus Imperatriz |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=74) |
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (EDITAL | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=118) |
+| Professor substituto — Campus Iporá (EDITAL Nº 33) | Campus Iporá |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=50) |
+| Professor efetivo (concurso público) — Universidade Federal Rural da Amazônia (E | Universidade Federal Rural da Amazônia |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=102) |
 | Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (EDITAL | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=121) |
 | Professor substituto em engenharia — Instituto Federal de Educação, Ciência e Te | Instituto Federal de Educação, Ciência e Tecnologia do Piauí | engenharia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=80) |
 | Professor efetivo (concurso público) — Pró-Reitoria de Gestão e Desenvolvimento  | Pró-Reitoria de Gestão e Desenvolvimento de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=125) |
@@ -2392,10 +2408,11 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (1932)
+## Públicas estaduais (1933)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| 02/12/2026-14h40 Professor da Udesc ministra conferência na Universidade de Mich | UDESC |  |  | sem prazo identificado | [link](https://www.udesc.br/noticia/professor_da_udesc_ministra_conferencia_na_universidade_de_michigan) |
 | Pesquisador — Instituto Nacional de Pesquisas da Amazônia (EDITAL Nº 30 - INPA/M | Instituto Nacional de Pesquisas da Amazônia |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10) |
 | Pós-doutorado — Universidade Estadual Paulista — Faculdade de Medicina (EDITAL N | Universidade Estadual Paulista — Faculdade de Medicina |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-101-de-30-de-novembro-de-2026-fmb-sta-abertura-de-inscricoes-20261130134446362322197) |
 | Pós-doutorado — Universidade Estadual Paulista — Faculdade de Medicina (EDITAL N | Universidade Estadual Paulista — Faculdade de Medicina |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-102-de-30-de-novembro-de-2026-fmb-sta-abertura-de-inscricoes-20261130134446362322213) |
@@ -4364,10 +4381,11 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (596)
+## Institutos públicos (597)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Pesquisador — Fundação Oswaldo Cruz (Edital complementar nº 23) | Fundação Oswaldo Cruz |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=186) |
 | Pesquisador — Instituto Nacional de Pesquisas da Amazônia (EDITAL 30) | Instituto Nacional de Pesquisas da Amazônia |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=13) |
 | Professor efetivo (concurso público) — Universidade da Integração Internacional  | Universidade da Integração Internacional da Lusofonia Afro-Brasileira |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27/11/2026&jornal=530&pagina=53) |
 | Professor efetivo (concurso público) — Universidade da Integração Internacional  | Universidade da Integração Internacional da Lusofonia Afro-Brasileira |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19/11/2026&jornal=530&pagina=74) |
@@ -4965,10 +4983,11 @@
 | Pós-doutorado — Instituto Nacional da Propriedade Industrial (EDITAL Nº 12/2026) | Instituto Nacional da Propriedade Industrial |  |  | sem prazo identificado | [link](https://www.in.gov.br/web/dou/-/edital-n-12/2026-712962900) |
 | Pós-doutorado — Instituto Nacional da Propriedade Industrial (EDITAL Nº 11/2026) | Instituto Nacional da Propriedade Industrial |  |  | sem prazo identificado | [link](https://www.in.gov.br/web/dou/-/edital-n-11/2026-712893562) |
 
-## Privadas (607)
+## Privadas (608)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor de Produção e Operações | Confidencial |  |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845462/professor-de-producao-e-operacoes) |
 | Professor - Técnico em Administração | Senac RJ | administração |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845306/professor-tecnico-em-administracao) |
 | Professor de Programação Orientada a Objetos E	arquitetura de Computadores | Confidencial | arquitetura/urbanismo |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845413/professor-de-programacao-orientada-a-objetos-e-arquitetura-de-computadores) |
 | Professor da FGV EAESP é o pesquisador nº 1 do Brasil no ranking Rising Stars of | FGV EAESP |  |  | sem prazo identificado | [link](https://eaesp.fgv.br/noticias/professor-da-fgv-eaesp-e-o-pesquisador-no-1-do-brasil-no-ranking-rising-stars-science-2026) |
