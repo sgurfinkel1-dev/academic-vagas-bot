@@ -1,10 +1,19 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2422)
+## Públicas federais (2431)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (EDITAL | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=46) |
+| Professor substituto em química — Pró-Reitoria de Gestão de Pessoas (EDITAL Nº 3 | Pró-Reitoria de Gestão de Pessoas | química |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=87) |
+| Professor substituto — Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e  | Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=38) |
+| EDITAIS DE 7 DE DEZEMBRO DE 2026 | Reitoria | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=56) |
+| Professor substituto em biologia — Coordenação de Gestão de Pessoas (EDITAL Nº 3 | Coordenação de Gestão de Pessoas | biologia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=45) |
+| Professor substituto — Fundação Universidade Federal de Sergipe (EDITAL Nº 10) | Fundação Universidade Federal de Sergipe |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92) |
+| Professor substituto em administração — Pró-Reitoria de Gestão de Pessoas (AVISO | Pró-Reitoria de Gestão de Pessoas | administração |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=60) |
+| Professor substituto — Gabinete (EDITAL Nº 243) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37) |
+| Professor substituto — Campus Caxias do Sul (EDITAL Nº 41) | Campus Caxias do Sul |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43) |
 | Professor efetivo (concurso público) — Universidade Federal Rural da Amazônia (R | Universidade Federal Rural da Amazônia |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=60) |
 | Professor substituto — Secretaria de Órgãos Colegiados (EDITAL Nº 72/2026) | Secretaria de Órgãos Colegiados |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=83) |
 | Professor efetivo (concurso público) — Fundação Universidade Federal do Amapá (E | Fundação Universidade Federal do Amapá |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=69) |
@@ -2428,10 +2437,12 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2041)
+## Públicas estaduais (2043)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Pós-doutorado — Universidade Estadual Paulista — Instituto de Biociências (EDITA | Universidade Estadual Paulista — Instituto de Biociências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-859-2026-cscgp-ibb-abertura-de-inscricoes-20261207134446562340407) |
+| 08/12/2026-15h23 Professor da Udesc Alto Vale escreve artigo sobre o Dia Interna | UDESC |  |  | sem prazo identificado | [link](https://www.udesc.br/noticia/professor_da_udesc_alto_vale_escreve_artigo_sobre_o_dia_internacional_dos_direitos_humanos) |
 | Professor substituto em matemática — Universidade Estadual Paulista — Faculdade  | Universidade Estadual Paulista — Faculdade de Ciências e Letras de Assis | matemática |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-422-de-6-de-novembro-de-2026-20261106134444162261811) |
 | Professor substituto em letras/linguística — Universidade Estadual Paulista — Fa | Universidade Estadual Paulista — Faculdade de Ciências e Letras | letras/linguística |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-317-2026-stgp-fcl-car-2026110613444311662262360) |
 | Professor substituto em administração — Universidade Estadual Paulista — Faculda | Universidade Estadual Paulista — Faculdade de Ciências Agrárias e Veterinárias | administração |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-406-2026-stgp-comissao-examinadora-202611061344413262262810) |
@@ -5125,10 +5136,11 @@
 | Pós-doutorado — Instituto Nacional da Propriedade Industrial (EDITAL Nº 12/2026) | Instituto Nacional da Propriedade Industrial |  |  | sem prazo identificado | [link](https://www.in.gov.br/web/dou/-/edital-n-12/2026-712962900) |
 | Pós-doutorado — Instituto Nacional da Propriedade Industrial (EDITAL Nº 11/2026) | Instituto Nacional da Propriedade Industrial |  |  | sem prazo identificado | [link](https://www.in.gov.br/web/dou/-/edital-n-11/2026-712893562) |
 
-## Privadas (608)
+## Privadas (609)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor de Mecânica | Fundação Salvador Arena |  |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2846238/professor-de-mecanica) |
 | Professor de Produção e Operações | Confidencial |  |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845462/professor-de-producao-e-operacoes) |
 | Professor - Técnico em Administração | Senac RJ | administração |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845306/professor-tecnico-em-administracao) |
 | Professor de Programação Orientada a Objetos E	arquitetura de Computadores | Confidencial | arquitetura/urbanismo |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845413/professor-de-programacao-orientada-a-objetos-e-arquitetura-de-computadores) |
