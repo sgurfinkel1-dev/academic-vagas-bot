@@ -1,10 +1,11 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2465)
+## Públicas federais (2466)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Docente (outros) em química — Universidade de São Paulo — Instituto de Ciências  | Universidade de São Paulo — Instituto de Ciências Biomédicas | química |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-icbdvacad-n-26-2026-de-23-de-novembro-de-2026-20261119134223662299745) |
 | Professor visitante — Campus Ibirité (EDITAL Nº 1286) | Campus Ibirité |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=71) |
 | Professor substituto em medicina — Escola de Enfermagem Anna Nery (EDITAL Nº 1.4 | Escola de Enfermagem Anna Nery | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=88) |
 | Professor substituto — Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e  | Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=66) |
@@ -2471,10 +2472,35 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2156)
+## Públicas estaduais (2181)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Docente (outros) — Universidade de São Paulo — Faculdade de Filosofia, Letras e  | Universidade de São Paulo — Faculdade de Filosofia, Letras e Ciências Humanas |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-dvacad-cil-edital-13-2026-de-12-de-novembro-de-2026-20261113134222162279993) |
+| Professor substituto — Universidade Estadual Paulista — Faculdade de Engenharia  | Universidade Estadual Paulista — Faculdade de Engenharia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-330-de-13-de-novembro-de-2026-202611131344410162279411) |
+| Professor efetivo (concurso público) — Universidade Estadual Paulista — Institut | Universidade Estadual Paulista — Instituto de Biociências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-de-13-de-novembro-de-2026-20261113134446562280771) |
+| Professor substituto — Universidade Estadual Paulista — Faculdade de Ciências, T | Universidade Estadual Paulista — Faculdade de Ciências, Tecnologia e Educação |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-202611131344425162281135) |
+| Docente (outros) em biologia — Universidade Estadual Paulista — Divisão Técnica  | Universidade Estadual Paulista — Divisão Técnica Administrativa | biologia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-202611131344432162281479) |
+| Professor substituto — Universidade Estadual Paulista — Instituto de Ciência e T | Universidade Estadual Paulista — Instituto de Ciência e Tecnologia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-200-2026-lista-definitiva-de-inscritos-20261113134441811662279799) |
+| Docente (outros) em educação — Universidade de São Paulo — Faculdade de Direito  | Universidade de São Paulo — Faculdade de Direito de Ribeirão Preto | educação |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-fdrp-n-036-2026-de-12-de-novembro-de-2026-20261113134221662281330) |
+| Professor substituto em administração — Universidade Estadual Paulista — Institu | Universidade Estadual Paulista — Instituto de Biociências | administração |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-828-2026-cscgp-ibb-revogacao-de-concurso-20261113134446562281264) |
+| Professor efetivo (concurso público) — Universidade Estadual de Campinas — Secre | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-02-p-14917-2026-de-13-de-novembro-de-2026-20261113134322762280471) |
+| Docente (outros) — Universidade Estadual de Campinas — Secretaria Geral (EDITAL  | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-22-p-29108-2026-de-13-de-novembro-de-2026-20261113134322762280500) |
+| CONCURSO Nº 34/2026, DE 13 DE NOVEMBRO DE 2026 | Secretaria da Saúde — Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP | biologia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-da-saude/concurso-n-34-2026-de-13-de-novembro-de-2026-202611131335222742279515) |
+| Docente (outros) — Universidade de São Paulo — Faculdade de Ciências Farmacêutic | Universidade de São Paulo — Faculdade de Ciências Farmacêuticas |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-053-de-13-de-novembro-de-2026-20261113134221262282132) |
+| COMUNICADO Nº 208-2026 - REF. CONCURSO 111-2026 | Universidade de São Paulo — Escola Politécnica | engenharia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-n-208-2026-ref-concurso-111-2026-202611131342291662282585) |
+| Docente (outros) — Universidade Estadual Paulista — Faculdade de Ciências Farmac | Universidade Estadual Paulista — Faculdade de Ciências Farmacêuticas |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-20261113134443262282206) |
+| Docente (outros) — Universidade Estadual Paulista — Instituto de Artes (EDITAL N | Universidade Estadual Paulista — Instituto de Artes |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-164-2026-202611131344420162279353) |
+| COMUNICADO - CONCURSO | Universidade de São Paulo — Escola de Artes, Ciências e Humanidades |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-202611131342211662282816) |
+| TERMO DE RETIFICAÇÃO DO EDITAL Nº 2/2026 | Universidade de São Paulo — Faculdade de Odontologia de Ribeirão Preto |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/termo-de-retificacao-do-edital-n-2-2026-20261113134222862282895) |
+| Professor efetivo (concurso público) em medicina — Universidade Estadual de Camp | Universidade Estadual de Campinas — Secretaria Geral | medicina |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-02-p-27562-2026-de-13-de-novembro-de-2026-20261113134322762280492) |
+| COMUNICADO - CONCURSO | Universidade de São Paulo — Escola de Artes, Ciências e Humanidades |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-concurso-202611131342211662282850) |
+| Pesquisador — Universidade Estadual Paulista — Faculdade de Ciências Agrárias e  | Universidade Estadual Paulista — Faculdade de Ciências Agrárias e Veterinárias |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-420-2026-stgp-resultado-e-classificacao-final-202611241344413262304003) |
+| Professor efetivo (concurso público) — Universidade Estadual de Campinas — Secre | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-38-p-27415-2026-de-18-de-novembro-de-2026-20261118134322762293785) |
+| Professor substituto — Universidade Estadual Paulista — Faculdade de Medicina (E | Universidade Estadual Paulista — Faculdade de Medicina |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-823-2026-cscgp-fm-lista-definitiva-de-inscritos-20261113134446362280213) |
+| REVOGAÇÃO - CONCURSO | Universidade Estadual Paulista — Instituto de Geociências e Ciências Exatas | matemática |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/revogacao-concurso-20261119134441723462296741) |
+| Docente (outros) em filosofia — Universidade de São Paulo — Faculdade de Direito | Universidade de São Paulo — Faculdade de Direito | filosofia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-19-de-6-de-outubro-de-2026-20261125134221562310773) |
+| Professor substituto em filosofia — Universidade Estadual Paulista — Faculdade d | Universidade Estadual Paulista — Faculdade de Ciências e Letras | filosofia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-346-2026-stgp-fcl-car-lista-definitiva-dos-inscritos-2026112513444311662309398) |
 | COMUNICADO - CONCURSO Nº 38/2026 | Universidade Estadual Paulista — Faculdade de Medicina Veterinária |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-38-2026-2026111213444221662277093) |
 | COMUNICADO - CONCURSO Nº 46/2026 | Universidade Estadual Paulista — Faculdade de Medicina Veterinária |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-46-2026-2026111213444221662277122) |
 | Professor substituto — Universidade Estadual Paulista — Faculdade de Engenharia  | Universidade Estadual Paulista — Faculdade de Engenharia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-283-2026-stgp-lista-definitiva-dos-inscritos-20261112134441112742276927) |
@@ -4667,10 +4693,12 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (625)
+## Institutos públicos (627)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| CONCURSO Nº 09.01, DE 13 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-13-de-novembro-de-2026-202611131314172742281447) |
+| CONCURSO Nº 08.01, DE 13 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-13-de-novembro-de-2026-202611131314172742281859) |
 | CONCURSO Nº 09.01, DE 12 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-12-de-novembro-de-2026-202611121314172742278942) |
 | Docente (outros) — Secretaria de Ciência, Tecnologia e Inovação — Centro Estadua | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-n-0701-de-12-de-novembro-de-2026-2026111213141762278848) |
 | Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-1501-de-12-de-novembro-de-2026-2026111213141762276996) |
