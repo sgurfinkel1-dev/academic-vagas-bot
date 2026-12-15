@@ -1,10 +1,31 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2466)
+## Públicas federais (2487)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Universidade Federal Fluminense (EDITAL Nº 157/2026) | Universidade Federal Fluminense |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=68) |
+| Professor substituto — Campus Almenara (EDITAL Nº 201) | Campus Almenara |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=55) |
+| Professor efetivo (concurso público) em medicina — Reitoria (EDITAL Nº 206) | Reitoria | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=67) |
+| Professor substituto em física — Instituto de Ciências Naturais, Humanas e Socia | Instituto de Ciências Naturais, Humanas e Sociais | física |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=86) |
+| Professor substituto — Campus Professora Cinobelina Elvas - Bom Jesus (EDITAL Nº | Campus Professora Cinobelina Elvas - Bom Jesus |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=87) |
+| Professor substituto — Campus Professora Cinobelina Elvas - Bom Jesus (EDITAL Nº | Campus Professora Cinobelina Elvas - Bom Jesus |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=88) |
+| Professor substituto em economia — Pró-Reitoria de Gestão de Pessoas (AVISO DE R | Pró-Reitoria de Gestão de Pessoas | economia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=72) |
+| Professor substituto — Campus Palmas (EDITAL Nº 76) | Campus Palmas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=65) |
+| Professor substituto em enfermagem — Diretora de Administração de Pessoas (Edita | Diretora de Administração de Pessoas | enfermagem |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=69) |
+| Professor substituto — Campus Barreirinhas (EDITAL Nº 226) | Campus Barreirinhas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=51) |
+| Professor substituto — Campus Sabará (EDITAL nº 7/2026) | Campus Sabará |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=54) |
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (EDITAL | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=66) |
+| Professor efetivo (concurso público) — Universidade Federal do Paraná (EDITAL Nº | Universidade Federal do Paraná |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=86) |
+| Professor visitante — Campus São Luis - Monte Castelo (EDITAL Nº 296/2026) | Campus São Luis - Monte Castelo |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=73) |
+| Professor substituto em engenharia — Pró-Reitoria de Gestão de Pessoas (AVISO DE | Pró-Reitoria de Gestão de Pessoas | engenharia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=88) |
+| Professor efetivo (concurso público) — Reitoria (EDITAL Nº 52 - IFFLU) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=43) |
+| DOU_EDITAL_52_2026_FINAL_REVISAO | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=51) |
+| Professor visitante — Gabinete (EDITAL Nº 154) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=77) |
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (EDITAL | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=82) |
+| Professor substituto — Gabinete (edital) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=78) |
+| Professor substituto — Universidade Federal Fluminense (EDITAL Nº 156/2026) | Universidade Federal Fluminense |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=83) |
 | Docente (outros) em química — Universidade de São Paulo — Instituto de Ciências  | Universidade de São Paulo — Instituto de Ciências Biomédicas | química |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-icbdvacad-n-26-2026-de-23-de-novembro-de-2026-20261119134223662299745) |
 | Professor visitante — Campus Ibirité (EDITAL Nº 1286) | Campus Ibirité |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=71) |
 | Professor substituto em medicina — Escola de Enfermagem Anna Nery (EDITAL Nº 1.4 | Escola de Enfermagem Anna Nery | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=88) |
@@ -2472,10 +2493,17 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2181)
+## Públicas estaduais (2188)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| REPUBLICAÇÃO COMUNICADO - CONCURSO Nº 11/2026 | Universidade de São Paulo — Instituto de Psicologia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/republicacao-comunicado-concurso-n-11-2026-2026121113422471662353649) |
+| CONCURSO | Universidade Estadual Paulista — Faculdade de Ciências Agrárias do Vale do Ribeira |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/concurso-20261211134442412742353699) |
+| ABERTURA - CONCURSO Nº 253/2026, DE 11 DE DEZEMBRO DE 2026 | Universidade Estadual Paulista — Faculdade de Filosofia e Ciências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-n-253-2026-de-11-de-dezembro-de-2026-20261211134441513672354722) |
+| ABERTURA - CONCURSO Nº 41/2026, DE 11 DE DEZEMBRO DE 2026 | Universidade de São Paulo — Escola de Comunicações e Artes |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-41-2026-de-11-de-dezembro-de-2026-202612111342223672355024) |
+| Pós-doutorado — Universidade Estadual de Campinas — Secretaria Geral (EDITAL Nº  | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-11-p-42883-2026-de-14-de-dezembro-de-2026-20261214134322762357096) |
+| EDITAL FO 72/2026 - CONCURSO DE PROFESSOR TITULAR | Universidade de São Paulo — Faculdade de Odontologia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-fo-72-2026-concurso-de-professor-titular-20261214134222662358941) |
+| Abertura de Concurso Público de Provas e Títulos para Provimento do Cargo de Pro | Universidade Estadual do Norte do Paraná (UENP) |  |  | sem prazo identificado | [link](https://dioe.pr.gov.br/ver/17566/169/professor) |
 | Docente (outros) — Universidade de São Paulo — Faculdade de Filosofia, Letras e  | Universidade de São Paulo — Faculdade de Filosofia, Letras e Ciências Humanas |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-n-dvacad-cil-edital-13-2026-de-12-de-novembro-de-2026-20261113134222162279993) |
 | Professor substituto — Universidade Estadual Paulista — Faculdade de Engenharia  | Universidade Estadual Paulista — Faculdade de Engenharia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-330-de-13-de-novembro-de-2026-202611131344410162279411) |
 | Professor efetivo (concurso público) — Universidade Estadual Paulista — Institut | Universidade Estadual Paulista — Instituto de Biociências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-de-13-de-novembro-de-2026-20261113134446562280771) |
@@ -4693,10 +4721,12 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (627)
+## Institutos públicos (629)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor visitante — Gabinete (EDITAL Nº 19/2026 - ALTERAÇÃO) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=85) |
+| Professor substituto — Decanato de Gestão de Pessoas (EDITAL DE ABERTURA Nº 147) | Decanato de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=96) |
 | CONCURSO Nº 09.01, DE 13 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-13-de-novembro-de-2026-202611131314172742281447) |
 | CONCURSO Nº 08.01, DE 13 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-13-de-novembro-de-2026-202611131314172742281859) |
 | CONCURSO Nº 09.01, DE 12 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-12-de-novembro-de-2026-202611121314172742278942) |
