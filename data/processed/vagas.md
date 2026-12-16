@@ -2493,10 +2493,16 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2188)
+## Públicas estaduais (2194)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| ABERTURA - CONCURSO Nº IQSC/USP – 026/2026, DE 15 DE DEZEMBRO DE 2026 | Universidade de São Paulo — Instituto de Química de São Carlos |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-iqsc-usp-026-2026-de-15-de-dezembro-de-2026-2026121513422493672361155) |
+| Pós-doutorado — Universidade de São Paulo — Instituto de Matemática e Estatístic | Universidade de São Paulo — Instituto de Matemática e Estatística |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-056-2026-de-15-de-dezembro-de-2026-20261215134224462362098) |
+| Pós-doutorado — Universidade Estadual de Campinas — Secretaria Geral (EDITAL Nº  | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-26-p-37848-2026-de-15-de-dezembro-de-2026-20261215134322762360393) |
+| Pós-doutorado — Universidade Estadual Paulista — Faculdade de Ciências e Letras  | Universidade Estadual Paulista — Faculdade de Ciências e Letras de Assis |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-475-de-15-de-dezembro-de-2026-20261215134444162361661) |
+| Processo Seletivo destinado à formação de cadastro de reserva de Professores Sub | Universidade do Estado do Rio de Janeiro (UERJ) | química |  | sem prazo identificado | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMTU=) |
+| 15/12/2026-16h18 Udesc oferece bolsas para estágio pós-doutoral em Artes Cênicas | UDESC | artes |  | sem prazo identificado | [link](https://www.udesc.br/noticia/udesc_oferece_bolsas_para_estagio_pos-doutoral_em_artes_cenicas) |
 | REPUBLICAÇÃO COMUNICADO - CONCURSO Nº 11/2026 | Universidade de São Paulo — Instituto de Psicologia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/republicacao-comunicado-concurso-n-11-2026-2026121113422471662353649) |
 | CONCURSO | Universidade Estadual Paulista — Faculdade de Ciências Agrárias do Vale do Ribeira |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/concurso-20261211134442412742353699) |
 | ABERTURA - CONCURSO Nº 253/2026, DE 11 DE DEZEMBRO DE 2026 | Universidade Estadual Paulista — Faculdade de Filosofia e Ciências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-n-253-2026-de-11-de-dezembro-de-2026-20261211134441513672354722) |
@@ -5355,10 +5361,11 @@
 | Pós-doutorado — Instituto Nacional da Propriedade Industrial (EDITAL Nº 12/2026) | Instituto Nacional da Propriedade Industrial |  |  | sem prazo identificado | [link](https://www.in.gov.br/web/dou/-/edital-n-12/2026-712962900) |
 | Pós-doutorado — Instituto Nacional da Propriedade Industrial (EDITAL Nº 11/2026) | Instituto Nacional da Propriedade Industrial |  |  | sem prazo identificado | [link](https://www.in.gov.br/web/dou/-/edital-n-11/2026-712893562) |
 
-## Privadas (609)
+## Privadas (610)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor da FGV EAESP publica dois artigos em série especial da The Lancet sobr | FGV EAESP |  |  | sem prazo identificado | [link](https://eaesp.fgv.br/blog/noticias-internas/professor-da-fgv-eaesp-publica-dois-artigos-em-serie-especial-da-lancet) |
 | Professor de Mecânica | Fundação Salvador Arena |  |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2846238/professor-de-mecanica) |
 | Professor de Produção e Operações | Confidencial |  |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845462/professor-de-producao-e-operacoes) |
 | Professor - Técnico em Administração | Senac RJ | administração |  | sem prazo identificado | [link](https://www.vagas.com.br/vagas/v2845306/professor-tecnico-em-administracao) |
