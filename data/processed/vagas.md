@@ -1,10 +1,20 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2487)
+## Públicas federais (2497)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto em medicina — Pró-Reitoria de Gestão de Pessoas (EDITAL PRO | Pró-Reitoria de Gestão de Pessoas | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=76) |
+| Professor substituto — Universidade Federal Fluminense (EDITAL Nº 164/2026) | Universidade Federal Fluminense |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=53) |
+| Professor substituto — Reitoria (EDITAL Nº 18) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=43) |
+| Professor efetivo (concurso público) em matemática — Pró-Reitoria de Recursos Hu | Pró-Reitoria de Recursos Humanos | matemática |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=57) |
+| Professor substituto — Campus São Borja (EDITAL Nº 202) | Campus São Borja |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=42) |
+| Professor substituto em agrárias — Instituto Federal de Educação, Ciência e Tecn | Instituto Federal de Educação, Ciência e Tecnologia do Piauí | agrárias |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=46) |
+| Professor substituto — Pró-Reitoria de Recursos Humanos (EDITAL nº 2.837) | Pró-Reitoria de Recursos Humanos |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=56) |
+| Professor substituto — Fundação Universidade Federal do Pampa (EDITAL Nº 365) | Fundação Universidade Federal do Pampa |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=77) |
+| Professor visitante — Pró-Reitoria de Pós-Graduação e Pesquisa (EDITAL Nº 6) | Pró-Reitoria de Pós-Graduação e Pesquisa |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=54) |
+| Professor substituto — Coordenação-Geral de Recursos Humanos (EDITAL Nº 60) | Coordenação-Geral de Recursos Humanos |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=48) |
 | Professor substituto — Universidade Federal Fluminense (EDITAL Nº 157/2026) | Universidade Federal Fluminense |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=68) |
 | Professor substituto — Campus Almenara (EDITAL Nº 201) | Campus Almenara |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=55) |
 | Professor efetivo (concurso público) em medicina — Reitoria (EDITAL Nº 206) | Reitoria | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=67) |
@@ -2493,10 +2503,11 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2194)
+## Públicas estaduais (2195)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| CONCURSO PÚBLICO PARA PROFESSOR ADJUN TO , DO DEPARTAMENTO DE ENGENHARIA DE PROD | Universidade do Estado do Rio de Janeiro (UERJ) | economia |  | sem prazo identificado | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMTY=) |
 | ABERTURA - CONCURSO Nº IQSC/USP – 026/2026, DE 15 DE DEZEMBRO DE 2026 | Universidade de São Paulo — Instituto de Química de São Carlos |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-iqsc-usp-026-2026-de-15-de-dezembro-de-2026-2026121513422493672361155) |
 | Pós-doutorado — Universidade de São Paulo — Instituto de Matemática e Estatístic | Universidade de São Paulo — Instituto de Matemática e Estatística |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-dvacad-056-2026-de-15-de-dezembro-de-2026-20261215134224462362098) |
 | Pós-doutorado — Universidade Estadual de Campinas — Secretaria Geral (EDITAL Nº  | Universidade Estadual de Campinas — Secretaria Geral |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-26-p-37848-2026-de-15-de-dezembro-de-2026-20261215134322762360393) |
@@ -4727,10 +4738,15 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (629)
+## Institutos públicos (634)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Universidade Tecnológica Federal do Paraná (EDITAL GABGEP | Universidade Tecnológica Federal do Paraná |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=67) |
+| Docente (outros) em educação — Secretaria da Educação — Gabinete da Secretária ( | Secretaria da Educação — Gabinete da Secretária | educação |  | sem prazo identificado | [link](https://www.diariooficial.rs.gov.br/materia?id=1515683) |
+| EDITAL Nº 11/2026 PUBLICAÇÃO ANUAL DOS CONTRATOS TEMPORÁRIOS PROFESSOR A SECRETÁ | Secretaria da Educação — Gabinete da Secretária | educação |  | sem prazo identificado | [link](https://www.diariooficial.rs.gov.br/materia?id=1515681) |
+| Docente (outros) em educação — Secretaria da Educação — Gabinete da Secretária ( | Secretaria da Educação — Gabinete da Secretária | educação |  | sem prazo identificado | [link](https://www.diariooficial.rs.gov.br/materia?id=1515669) |
+| Premiações científicas reforçam trabalho conjunto entre pesquisadores e bolsista | Embrapa |  |  | sem prazo identificado | [link](https://www.embrapa.br/busca-de-noticias/-/noticia/151470237/premiacoes-cientificas-reforcam-trabalho-conjunto-entre-pesquisadores-e-bolsistas) |
 | Professor visitante — Gabinete (EDITAL Nº 19/2026 - ALTERAÇÃO) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=85) |
 | Professor substituto — Decanato de Gestão de Pessoas (EDITAL DE ABERTURA Nº 147) | Decanato de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=96) |
 | CONCURSO Nº 09.01, DE 13 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0901-de-13-de-novembro-de-2026-202611131314172742281447) |
@@ -5976,10 +5992,11 @@
 | docente — DO de Itapeva | Itapeva |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3522406/2026-06-30/ecaf547ff241653f43a22362d540f1219dfa47af.pdf) |
 | docente — DO de Itapeva | Itapeva |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3522406/2026-06-30/85523622ddd96103af46e00f453640485d575ec8.pdf) |
 
-## Bolsas / pós-doc / agências (513)
+## Bolsas / pós-doc / agências (514)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Pós-doutorado FAPESP | FGV EAESP |  |  | sem prazo identificado | [link](https://eaesp.fgv.br/noticias/pos-doutorado-fapesp-0) |
 | Bolsa de TT-II em Oncologia / Pesquisa Clínica | Instituto do Câncer do Estado de São Paulo (ICESP) |  |  | sem prazo identificado | [link](https://fapesp.br/oportunidades/Control/../aspectos-diagnosticos-e-prognosticos-da-funcao-renal-em-pacientes-com-cancer/10026/) |
 | Bolsa de TT-V em Medicina Veterinária/Regenerativa, Biomateriais | 3D Biotechnology Solutions – Engenharia de Tecidos | Medicina |  | sem prazo identificado | [link](https://fapesp.br/oportunidades/Control/../kit-comercial-de-membrana-eletrofiada-associada-ao-lisado-plaquetario-como-estrategia-de-engenharia-tecidual-para-aplicacao-em-medicina-regenerativa-veterinaria/10032/) |
 | Bolsa de Mestrado em Desenvolvimento de Processos | Escola Superior de Agricultura Luiz de Queiroz, Universidade de São Paulo (ESALQ-USP) |  |  | sem prazo identificado | [link](https://fapesp.br/oportunidades/Control/../estrategias-inovadoras-de-biorrefinaria-para-plantas-alimenticias-nao-convencionais/10030/) |
