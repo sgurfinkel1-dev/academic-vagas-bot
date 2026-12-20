@@ -2541,10 +2541,13 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2299)
+## Públicas estaduais (2302)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Bolsa em educação — Universidade de São Paulo — Faculdade de Filosofia, Ciências | Universidade de São Paulo — Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto | educação |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-spg-020-2026-processo-seletivo-programa-de-pos-graduacao-em-educacao-20261201134222062326286) |
+| Professor substituto — Universidade Estadual Paulista — Faculdade de Filosofia e | Universidade Estadual Paulista — Faculdade de Filosofia e Ciências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-248-de-30-de-novembro-de-2026-20261130134441512742320506) |
+| Professor substituto em filosofia — Universidade Estadual Paulista — Faculdade d | Universidade Estadual Paulista — Faculdade de Ciências e Letras de Assis | filosofia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-449-de-30-de-novembro-de-2026-20261130134444162322799) |
 | Professor substituto em engenharia — Universidade Estadual Paulista — Faculdade  | Universidade Estadual Paulista — Faculdade de Engenharia | engenharia |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-290-2026-stgp-deferimento-indeferimento-de-inscricoes-20261118134441112742292623) |
 | Docente (outros) — Universidade de São Paulo — Escola de Educação Física e Espor | Universidade de São Paulo — Escola de Educação Física e Esporte de Ribeirão Preto |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-ppgefe-n-07-de-17-de-novembro-de-2026-2026111813422462292176) |
 | COMUNICADO - CONCURSO | Universidade Estadual Paulista — Instituto de Geociências e Ciências Exatas |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-20261118134441721662293083) |
