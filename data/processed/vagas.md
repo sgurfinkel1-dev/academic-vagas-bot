@@ -1,10 +1,21 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2545)
+## Públicas federais (2556)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Campus Iporá (EDITAL Nº 32) | Campus Iporá |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=37) |
+| Professor substituto — Diretoria de Planejamento e Desenvolvimento da Educação ( | Diretoria de Planejamento e Desenvolvimento da Educação |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=45) |
+| Professor substituto em engenharia — Fundação Universidade Federal do Piauí (EDI | Fundação Universidade Federal do Piauí | engenharia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=84) |
+| Professor efetivo (concurso público) — Fundação Universidade Federal do Amapá (E | Fundação Universidade Federal do Amapá |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=81) |
+| Professor substituto — Gabinete (Edital nº 26 - CÂMPUS FORMOSA) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=38) |
+| Professor efetivo (concurso público) — Reitoria (EDITAL Nº 207) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=51) |
+| Professor substituto — Pró-Reitoria de Gestão com Pessoas (EDITAL Nº 897) | Pró-Reitoria de Gestão com Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=68) |
+| Professor substituto — Universidade Federal Fluminense (EDITAL Nº 177/2026) | Universidade Federal Fluminense |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=61) |
+| Professor efetivo (concurso público) — Departamento de Administração Pessoal (ED | Departamento de Administração Pessoal |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=64) |
+| Professor substituto — Campus Arinos (EDITAL Nº 141) | Campus Arinos |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=41) |
+| Professor substituto — Universidade Federal do Sul e Sudeste do Pará (EDITAL) | Universidade Federal do Sul e Sudeste do Pará |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=69) |
 | Professor substituto em matemática — Reitoria (EDITAL Nº 2868) | Reitoria | matemática |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=98) |
 | Professor substituto — Secretaria de Órgãos Colegiados (EDITAL Nº 73/2026) | Secretaria de Órgãos Colegiados |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=125) |
 | Professor substituto — Pró-Reitoria de Gestão com Pessoas (EDITAL Nº 893) | Pró-Reitoria de Gestão com Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=115) |
@@ -4913,10 +4924,13 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (657)
+## Institutos públicos (660)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Universidade Tecnológica Federal do Paraná (EDITAL GABGEP | Universidade Tecnológica Federal do Paraná |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=73) |
+| Docente (outros) — Conselho Regional de Engenharia e Agronomia da Bahia (RETIFIC | Conselho Regional de Engenharia e Agronomia da Bahia |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=176) |
+| IMPA Tech Nordeste Professor (IMPA Tech NE) Clique aqui para ver mais | IMPA |  |  | sem prazo identificado | [link](https://impa.br/vaga/professor-impa-tech-nordeste/) |
 | Docente (outros) — Hospital Militar de Área de Manaus (EDITAL DE NOTIFICAÇÃO - U | Hospital Militar de Área de Manaus |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=17) |
 | CONCURSO Nº 02.01, DE 19 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0201-de-19-de-novembro-de-2026-202611191314172742299444) |
 | Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0501-de-19-de-novembro-de-2026-2026111913141762298134) |
