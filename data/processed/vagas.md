@@ -1,10 +1,19 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2572)
+## Públicas federais (2581)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (RETIFI | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=62) |
+| Professor substituto — Departamento de Seleção (EDITAL PROEN/DES Nº 164) | Departamento de Seleção |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=54) |
+| Professor substituto — Reitoria (EDITAL Nº 2893) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=59) |
+| Professor substituto em medicina — Escola de Enfermagem Anna Nery (EDITAL Nº 1.4 | Escola de Enfermagem Anna Nery | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=63) |
+| Professor substituto — Instituto de Biofísica Carlos Chagas Filho (EDITAL Nº 1.4 | Instituto de Biofísica Carlos Chagas Filho |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=67) |
+| Professor substituto — Campus Crato (EDITAL N° 59) | Campus Crato |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=44) |
+| Professor substituto em biologia — Gabinete (EDITAL N° 137) | Gabinete | biologia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=50) |
+| Professor visitante — Reitoria (EDITAL Nº 257) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=48) |
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (EDITAL | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=73) |
 | Professor substituto em matemática — Campus Assis Chateaubriand (EDITAL Nº 173) | Campus Assis Chateaubriand | matemática |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=41) |
 | Professor substituto — Campus Alvorada (EDITAL CAMPUS ALVORADA Nº 75) | Campus Alvorada |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=43) |
 | EDITAIS DE 22 DE DEZEMBRO DE 2026 | Reitoria | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=51) |
@@ -2578,10 +2587,21 @@
 | Remoção de Servidores Docentes | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1485) |
 | Retribuição por Titulação Docente | UFRGS |  |  | sem prazo identificado | [link](https://www.ufrgs.br/progesp/?page_id=1035) |
 
-## Públicas estaduais (2323)
+## Públicas estaduais (2334)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| ABERTURA - CONCURSO Nº 243/2026, DE 23 DE NOVEMBRO DE 2026 | Universidade Estadual Paulista — Faculdade de Filosofia e Ciências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/abertura-concurso-n-243-2026-de-23-de-novembro-de-2026-20261123134441513672301988) |
+| Professor substituto em letras/linguística — Universidade Estadual Paulista — Fa | Universidade Estadual Paulista — Faculdade de Ciências e Letras | letras/linguística |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-343-2026-stgp-fcl-car-20261123134443162302216) |
+| Pesquisador — Universidade de São Paulo — Instituto de Matemática e Estatística  | Universidade de São Paulo — Instituto de Matemática e Estatística |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-20261203134224462331734) |
+| Pesquisador — Universidade Estadual Paulista — Faculdade de Filosofia e Ciências | Universidade Estadual Paulista — Faculdade de Filosofia e Ciências |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-02-2026-de-3-de-dezembro-de-2026-202612031344415162332284) |
+| Docente (outros) — Universidade Estadual de Campinas — Diretoria Geral de Recurs | Universidade Estadual de Campinas — Diretoria Geral de Recursos Humanos |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-de-desistencia-de-30-de-novembro-de-2026-20261130134322562320667) |
+| COMUNICADO - CONCURSO Nº 40/2026 | Universidade Estadual Paulista — Faculdade de Medicina Veterinária |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-40-2026-2026112413444221662304051) |
+| Professor substituto em química — Universidade Estadual Paulista — Faculdade de  | Universidade Estadual Paulista — Faculdade de Ciências | química |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-520-2026-de-30-de-novembro-de-2026-stgp-comissao-examinadora-do-concurso-492-2026-do-depto-de-quimica-20261130134445362320372) |
+| COMUNICADO - CONCURSO Nº 347/2026 | Universidade Estadual Paulista — Instituto de Biociências, Letras e Ciências Exatas | letras/linguística |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/comunicado-concurso-n-347-2026-20261130134441911662321417) |
+| Professor substituto em química — Universidade Estadual Paulista — Faculdade de  | Universidade Estadual Paulista — Faculdade de Ciências | química |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-519-2026-de-30-de-novembro-de-2026-stgp-comissao-examinadora-do-concurso-491-2026-do-depto-de-quimica-20261130134445362320365) |
+| REVOGAÇÃO - CONCURSO | Universidade Estadual Paulista — Instituto de Geociências e Ciências Exatas | computação |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/revogacao-concurso-20261201134441723462324152) |
+| Últimas notícias UEL confirma pagamento de 13º integral para grupo de professore | UEL |  |  | sem prazo identificado | [link](https://operobal.uel.br/ultimas/2026/12/23/uel-confirma-pagamento-de-13o-integral-para-grupo-de-professores-cres/) |
 | CONCURSO PÚBLICO PARA PROFESSOR ASSISTENTE, DO DEPARTAMENTO DE CIÊNCIAS MÉDICAS  | Universidade do Estado do Rio de Janeiro (UERJ) |  |  | sem prazo identificado | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMjM=) |
 | CONCURSO Nº 295/2026, DE 19 DE NOVEMBRO DE 2026 | Universidade Estadual Paulista — Faculdade de Engenharia |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/concurso-n-295-2026-de-19-de-novembro-de-2026-20261119134441112742297045) |
 | Professor substituto — Universidade Estadual Paulista — Instituto de Biociências | Universidade Estadual Paulista — Instituto de Biociências, Letras e Ciências Exatas |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/universidade-estadual-paulista/edital-n-388-2026-csjrp-resultado-da-analise-das-inscricoes-202611191344419162297818) |
@@ -4941,10 +4961,14 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (662)
+## Institutos públicos (666)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| CONCURSO Nº 13.01, DE 23 DE NOVEMBRO DE 2026 | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-1301-de-23-de-novembro-de-2026-202611231314172742302301) |
+| Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-1501-de-23-de-novembro-de-2026-2026112313141762302583) |
+| Pesquisador — Secretaria de Meio Ambiente, Infraestrutura e Logística — Departam | Secretaria de Meio Ambiente, Infraestrutura e Logística — Departamento de Recursos Humanos |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-03-2026-de-3-de-dezembro-de-2026-20261203133112362335175) |
+| Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0501-de-23-de-novembro-de-2026-2026112313141762302417) |
 | Docente (outros) — Instituto Nacional de Estudos e Pesquisas Educacionais Anísio | Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=47) |
 | Docente (outros) — Gabinete (EDITAL nº 13/2026) | Gabinete |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=86) |
 | Professor substituto — Universidade Tecnológica Federal do Paraná (EDITAL GABGEP | Universidade Tecnológica Federal do Paraná |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=530&pagina=73) |
