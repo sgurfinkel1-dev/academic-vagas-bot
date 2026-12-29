@@ -1,10 +1,20 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2586)
+## Públicas federais (2596)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Campus Araçuaí (EDITAL Nº 266) | Campus Araçuaí |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=40) |
+| Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (edital | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=52) |
+| Professor visitante — Campus Santa Cruz (EDITAL Nº 99) | Campus Santa Cruz |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=45) |
+| Professor substituto — Campus Sobral (Edital Nº 19/2026) | Campus Sobral |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=37) |
+| Professor substituto em engenharia — Departamento de Engenharia Civil (EDITAL Nº | Departamento de Engenharia Civil | engenharia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=65) |
+| Professor substituto em matemática — Campus Patos de Minas (EDITAL Nº 45) | Campus Patos de Minas | matemática |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=48) |
+| Professor substituto — Instituto Federal de Educação, Ciência e Tecnologia de Ma | Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul |  | 14/01/2027 | aberta | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=39) |
+| Professor substituto — Universidade Federal do Estado do Rio de Janeiro (EDITAL  | Universidade Federal do Estado do Rio de Janeiro |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=68) |
+| Professor substituto em psicologia — Coordenação do Programa de Pós-Graduação em | Coordenação do Programa de Pós-Graduação em Psicologia | psicologia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=67) |
+| Professor substituto — Campus Ji-Paraná (EDITAL Nº 53) | Campus Ji-Paraná |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=46) |
 | Professor substituto — Campus Ibirubá (EDITAL Nº 34) | Campus Ibirubá |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=530&pagina=30) |
 | Professor substituto — Secretaria de Órgãos Colegiados (EDITAL DE SELEÇÃO Nº 77/ | Secretaria de Órgãos Colegiados |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=530&pagina=41) |
 | Professor substituto — Reitoria (EDITAL Nº 265) | Reitoria |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=530&pagina=26) |
@@ -5059,10 +5069,12 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (675)
+## Institutos públicos (677)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| RESULTADO DA CHAMADA PÚBLICA | Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=33) |
+| RESULTADO DA CHAMADA PÚBLICA | Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=34) |
 | Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0501-de-27-de-novembro-de-2026-2026112713141762318279) |
 | Docente (outros) — Secretaria de Ciência, Tecnologia e Inovação — Centro Estadua | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0503-de-26-de-novembro-de-2026-2026112613141762314342) |
 | Docente (outros) — Secretaria de Ciência, Tecnologia e Inovação — Centro Estadua | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0501-de-26-de-novembro-de-2026-2026112613141762314044) |
