@@ -1,10 +1,20 @@
 # Vagas acadêmicas encontradas
 
 
-## Públicas federais (2596)
+## Públicas federais (2606)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor efetivo (concurso público) — Universidade Federal de Rondonópolis (EDI | Universidade Federal de Rondonópolis |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=103) |
+| Professor substituto — Campus Crato (EDITAL Nº 61) | Campus Crato |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=54) |
+| Professor substituto em biologia — Departamento de Administração Pessoal (EDITAL | Departamento de Administração Pessoal | biologia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=100) |
+| Professor substituto em economia — Instituto Federal de Educação, Ciência e Tecn | Instituto Federal de Educação, Ciência e Tecnologia do Piauí | economia |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=67) |
+| Professor substituto — Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e  | Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=53) |
+| Professor visitante em administração — Reitoria (EDITAL Nº 254) | Reitoria | administração |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=65) |
+| Professor substituto em medicina — Faculdade de Medicina (EDITAL Nº 1.498) | Faculdade de Medicina | medicina |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=102) |
+| Professor efetivo (concurso público) — Universidade Federal do Paraná (EDITAL Nº | Universidade Federal do Paraná |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=99) |
+| Professor substituto em administração — Campus Parnamirim (EDITAL Nº 1) | Campus Parnamirim | administração |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=68) |
+| Professor substituto — Instituto Federal de Educação, Ciência e Tecnologia Farro | Instituto Federal de Educação, Ciência e Tecnologia Farroupilha |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=55) |
 | Professor substituto — Campus Araçuaí (EDITAL Nº 266) | Campus Araçuaí |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=40) |
 | Professor efetivo (concurso público) — Pró-Reitoria de Gestão de Pessoas (edital | Pró-Reitoria de Gestão de Pessoas |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=52) |
 | Professor visitante — Campus Santa Cruz (EDITAL Nº 99) | Campus Santa Cruz |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=45) |
@@ -5069,10 +5079,11 @@
 | docente — DO de Águas de São Pedro | Águas de São Pedro |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3500600/2026-06-26/beecb8ea9b527c2c597ae4b487bd68b830652a16.pdf) |
 | pós-doutorado — DO de Vinhedo | Vinhedo |  |  | sem prazo identificado | [link](https://data.queridodiario.ok.org.br/3556701/2026-06-24/ebda647755e334245c8692767cb619767ab4983b.pdf) |
 
-## Institutos públicos (677)
+## Institutos públicos (678)
 
 | Vaga | Instituição | Área | Prazo | Status | Link |
 |---|---|---|---|---|---|
+| Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-1501-de-29-de-dezembro-de-2026-2026122913141762385537) |
 | RESULTADO DA CHAMADA PÚBLICA | Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=33) |
 | RESULTADO DA CHAMADA PÚBLICA | Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão |  |  | sem prazo identificado | [link](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=34) |
 | Professor substituto — Secretaria de Ciência, Tecnologia e Inovação — Centro Est | Secretaria de Ciência, Tecnologia e Inovação — Centro Estadual de Educação Tecnológica Paula Souza |  |  | sem prazo identificado | [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-0501-de-27-de-novembro-de-2026-2026112713141762318279) |
